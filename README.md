@@ -11,7 +11,7 @@
 [![Status](https://img.shields.io/badge/status-active-success.svg)]()
 [![GitHub Issues](https://img.shields.io/github/issues/fatihaziz/space-invader-rust-oop.svg)]()
 [![GitHub Pull Requests](https://img.shields.io/github/issues-pr/fatihaziz/space-invader-rust-oop.svg)]()
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](/LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-blue.svg)](LICENSE)
 
 </div>
 
